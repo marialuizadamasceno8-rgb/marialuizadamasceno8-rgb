@@ -2,33 +2,46 @@
 
 <div align="center">
 
-# ✦ MARIA LUIZA ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6D263F&height=160&section=header&text=Maria%20Luiza&fontSize=48&fontColor=F7EDE3&fontAlignY=45&desc=DESENVOLVEDORA%20EM%20FORMA%C3%87%C3%83O&descSize=15&descAlignY=72&descColor=E8BFC8" width="100%"/>
 
-### 🐍 DESENVOLVEDORA EM FORMAÇÃO
+### ♡ Transformando ideias em experiências digitais.
 
-Estudante de Análise e Desenvolvimento de Sistemas
+**Análise e Desenvolvimento de Sistemas**
 
-*Transformando ideias em projetos e conhecimento em possibilidades.*
-
-**TECNOLOGIA • PROGRAMAÇÃO • DESENVOLVIMENTO**
+`Desenvolvimento Web` • `Programação` • `Tecnologia`
 
 </div>
 
 ---
 
-## 🧙🏻‍♀️ A BRUXA POR TRÁS DO CÓDIGO
-
-Olá! Sou Maria Luiza, estudante de Análise e Desenvolvimento de Sistemas e apaixonada pelo universo da tecnologia.
-
-Minha jornada na programação começou com a curiosidade de entender como as coisas funcionam e como transformar ideias em soluções digitais.
-
-Atualmente, estou desenvolvendo meus conhecimentos em programação, desenvolvimento web e lógica computacional, sempre buscando aprender algo novo e colocar esse conhecimento em prática.
-
-Acredito que cada linha de código representa uma nova possibilidade de aprendizado.
-
-> "São as nossas escolhas que revelam quem realmente somos."
 
 ---
+
+
+<div align="center">
+
+## ♡ SOBRE MIM
+
+<img src="https://img.shields.io/badge/ADS-6D263F?style=flat-square"/>
+<img src="https://img.shields.io/badge/DEV%20IN%20PROGRESS-B85C78?style=flat-square"/>
+<img src="https://img.shields.io/badge/TECH%20LOVER-E8BFC8?style=flat-square&logoColor=29212A"/>
+
+</div>
+
+Olá! Sou **Maria Luiza**, estudante de Análise e Desenvolvimento de Sistemas e apaixonada por tecnologia e desenvolvimento de soluções digitais.
+
+Atualmente, estou construindo minha jornada na programação, explorando diferentes linguagens, ferramentas e possibilidades dentro do desenvolvimento de software.
+
+Gosto de transformar ideias em projetos, experimentar novas tecnologias e aprender colocando a mão no código.
+
+<div align="center">
+
+♡ *Um passo de cada vez, uma linha de código por vez.*
+
+</div>
+
+---
+
 
 ## 🏆 CONQUISTAS DA MINHA JORNADA
 
