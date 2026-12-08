@@ -1,93 +1,134 @@
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=071A13&height=180&section=header&text=MARIA%20LUIZA&fontSize=44&fontColor=39E58C&fontAlignY=42&desc=DEVELOPMENT%20%7C%20TECHNOLOGY%20%7C%20DESIGN&descSize=13&descColor=D1FAE5&descAlignY=70"/>
+# ✦ MARIA LUIZA ✦
 
-# Olá, eu sou a Malu! 👋
+### 🐍 DESENVOLVEDORA EM FORMAÇÃO
 
-### 💚 Estudante de Análise e Desenvolvimento de Sistemas
+Estudante de Análise e Desenvolvimento de Sistemas
 
-Construindo conhecimentos, explorando tecnologias e transformando ideias em projetos.
+*Transformando ideias em projetos e conhecimento em possibilidades.*
+
+**TECNOLOGIA • PROGRAMAÇÃO • DESENVOLVIMENTO**
 
 </div>
 
 ---
 
-## 🖥️ Sobre mim
+## 🧙🏻‍♀️ A BRUXA POR TRÁS DO CÓDIGO
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
-- 💻 Interessada em desenvolvimento de software e tecnologia.
-- 🎨 Conhecimentos em UX/UI Design e desenvolvimento Front-end.
-- 🌱 Atualmente estudando Java, Python e JavaScript.
-- 🚀 Desenvolvendo projetos acadêmicos e pessoais.
-- 🇧🇷 Brasil.
+Olá! Sou Maria Luiza, estudante de Análise e Desenvolvimento de Sistemas e apaixonada pelo universo da tecnologia.
 
----
+Minha jornada na programação começou com a curiosidade de entender como as coisas funcionam e como transformar ideias em soluções digitais.
 
-## ⚡ Tecnologias e conhecimentos
+Atualmente, estou desenvolvendo meus conhecimentos em programação, desenvolvimento web e lógica computacional, sempre buscando aprender algo novo e colocar esse conhecimento em prática.
 
-**Linguagens de programação**
+Acredito que cada linha de código representa uma nova possibilidade de aprendizado.
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=java,python,javascript"/>
-</div>
-
-**Desenvolvimento Web**
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,php"/>
-</div>
-
-**Banco de dados e ferramentas**
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma"/>
-</div>
+> "São as nossas escolhas que revelam quem realmente somos."
 
 ---
 
-## 🚀 Projetos em destaque
+## 🏆 CONQUISTAS DA MINHA JORNADA
 
-### ☕ Java Exercises
+<div align="center">
 
-Repositório de exercícios e práticas de programação em Java, com foco em lógica de programação, estruturas de repetição e arrays.
+### ✨ Cada conquista é um novo capítulo da minha história
 
-[![Java Exercises](https://img.shields.io/badge/ACESSAR%20PROJETO-16A36A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizadamasceno8-rgb/java_exercicios)
+</div>
 
-### 🚌 CONECTA
+| 🏅 Conquista | 📜 Jornada |
+|:---|:---|
+| 🎓 Primeiro semestre | Conclusão do primeiro semestre de ADS |
+| ☕ Java | Prática de lógica de programação e estruturas de repetição |
+| 🧩 Arrays e Matrizes | Desenvolvimento de exercícios e resolução de problemas |
+| 🌐 Desenvolvimento Web | Criação de projetos utilizando tecnologias web |
+| 💻 Git e GitHub | Versionamento e organização de projetos |
+| 🪄 Projetos pessoais | Desenvolvimento de aplicações e experiências digitais |
 
-Projeto acadêmico de mobilidade urbana que busca integrar informações sobre transporte público em uma única plataforma.
+<div align="center">
+
+### 🌿 Minha evolução continua...
+
+*O conhecimento é a magia que transforma possibilidades em realidade.*
+
+</div>
+
+---
+
+
+## 🔮 MEU LIVRO DE FEITIÇOS E TECNOLOGIAS
+
+### 🐍 Linguagens de programação
+
+<div align="center">
+
+`Java` • `Python` • `JavaScript`
+
+</div>
+
+### 🌐 Desenvolvimento Web
+
+<div align="center">
+
+`HTML5` • `CSS3` • `React` • `Node.js` • `PHP`
+
+</div>
+
+### ⚒️ Ferramentas e ambientes
+
+<div align="center">
+
+`Git` • `GitHub` • `VS Code` • `Figma` • `MySQL`
+
+</div>
+
+---
+
+## 🏰 PROJETOS E CRIAÇÕES MÁGICAS
+
+*Toda grande criação começa com uma ideia.*
+
+### ☕ Exercícios em Java
+
+Repositório de estudos e práticas em Java, com foco em lógica de programação, estruturas de repetição, arrays e matrizes.
+
+<div align="center">
+
+[📂 Acessar repositório Java](https://github.com/marialuizadamasceno8-rgb/java_exercicios)
+
+
+</div>
 
 ### 💄 Divine Glow
 
-Projeto de loja virtual de maquiagem, explorando conceitos de desenvolvimento Front-end e experiência do usuário.
+Projeto de loja virtual de maquiagem, explorando conceitos de desenvolvimento web, organização de páginas e experiência do usuário.
 
----
+### 🌸 Meu Cachos
 
-## 📊 GitHub Statistics
+Projeto de desenvolvimento web voltado ao universo dos cabelos cacheados, com foco na criação de uma experiência digital e na aplicação de tecnologias Front-end.
 
 <div align="center">
 
-<img width="90%" src="https://streak-stats.demolab.com?user=marialuizadamasceno8-rgb&theme=dark&background=071A13&ring=39E58C&fire=16A36A&currStreakLabel=39E58C&sideLabels=D1FAE5&dates=9CA3AF&hide_border=true"/>
+[📂 Acessar repositório Meu Cachos](https://github.com/marialuizadamasceno8-rgb/meus-cachos)
 
 </div>
 
 ---
 
-## 📫 Vamos nos conectar?
+## 🦉 CORREIO DAS CORUJAS
 
 <div align="center">
 
-<a href="https://github.com/marialuizadamasceno8-rgb">
-<img src="https://img.shields.io/badge/GitHub-071A13?style=for-the-badge&logo=github&logoColor=39E58C"/>
-</a>
+Se quiser conhecer meus estudos, acompanhar meus projetos ou trocar ideias sobre tecnologia, será muito bem-vindo!
 
-</div>
-
-<div align="center">
+[🐙 VISITAR MEU GITHUB](https://github.com/marialuizadamasceno8-rgb)
 
 ### 💚 Sempre aprendendo. Sempre evoluindo.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=123D2B&height=110&section=footer"/>
+*Mal feito é melhor do que não feito. Cada tentativa é parte da jornada.*
 
 </div>
+
+---
